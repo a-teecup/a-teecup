@@ -1,3 +1,3 @@
 - Hello, I'm Allison (欣倩)!
-- I currently work at Instagram Trust & Safety (i.e. protecting users from harmful content).
+- I work at Instagram Trust & Safety (i.e. protecting users from harmful content).
 - I recently graduated from Stanford University with a master's in CS and bachelor's in math and music.
